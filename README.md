@@ -1,6 +1,12 @@
 # Nguyen Ngo
 
-I'm a staff software engineer based in Ho Chi Minh City, Vietnam. I build backend platforms and work remotely with startup teams in the US, Australia and Singapore. At Menlo Research, I contribute to [Jan](https://github.com/janhq/jan), an open-source project for running AI locally.
+I'm a staff software engineer based in Ho Chi Minh City, Vietnam. I build backend platforms and work remotely with startup teams in the US, Australia and Singapore.
+
+## Menlo Research
+
+At [Menlo Research](https://github.com/menloresearch), I build cloud and edge services for Asimov, the lab's open-source humanoid robot. My work focuses on how operators pair with a robot, control it remotely and share access with teammates. I also contribute to [Jan](https://github.com/janhq/jan), which lets developers run AI models locally.
+
+The lab publishes the [Asimov 1 robot design](https://github.com/menloresearch/asimov-1) and [Cyclotron](https://github.com/menloresearch/cyclotron), its Isaac Lab framework for training Asimov with reinforcement learning.
 
 ## Selected work on Jan
 
