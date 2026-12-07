@@ -9,4 +9,9 @@ I'm a staff software engineer based in Ho Chi Minh City, Vietnam. I build backen
 - **Observability.** I added session IDs to agent metrics and kept measurements available for retry when an export failed. [Agent PR #9099](https://github.com/janhq/jan/pull/9099)
 - **Authentication and onboarding.** I fixed the web build and Google sign-in through Keycloak, and updated the setup guide. [Server PR #494](https://github.com/janhq/server/pull/494)
 
+## Other open-source projects
+
+- **[Tokamak](https://github.com/tokamakhq/tokamak)** is a gateway for managing access to AI providers. I built Tokamak Lite so teams can run it with one container and PostgreSQL, and changed how the CLI ships so users can install it from GitHub Releases. [Tokamak Lite #33](https://github.com/tokamakhq/tokamak/pull/33) · [CLI distribution #28](https://github.com/tokamakhq/tokamak/pull/28)
+- **[Code AIO](https://github.com/solana221325/code-aio)** is a local-first AI agent harness I contribute to. Its plugin architecture lets developers extend the agent and run it with local models or hosted providers.
+
 My broader work spans product architecture, payment integrations and data platforms. My [LinkedIn profile](https://www.linkedin.com/in/ngonguyenlocnguyen/) covers my experience building products and engineering teams.
