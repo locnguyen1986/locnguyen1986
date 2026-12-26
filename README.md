@@ -27,7 +27,7 @@ I built Jan's self-hosted chat platform from the React client to the Go services
 
 ## Other open-source projects
 
-- **[Tokamak](https://github.com/tokamakhq/tokamak)** is a gateway for managing access to AI providers. I built Tokamak Lite so teams can run it with one container and PostgreSQL, and changed how the CLI ships so users can install it from GitHub Releases. [Tokamak Lite #33](https://github.com/tokamakhq/tokamak/pull/33) · [CLI distribution #28](https://github.com/tokamakhq/tokamak/pull/28)
+- **[Tokevo](https://github.com/locnguyen1986/tokevo)** is an open source AI router you host: one endpoint for every model, showing what your AI work costs and what it's for. I build it in Go, React and Rust. One command starts Tokevo Lite with its own PostgreSQL, and teams can see spending by person, project and tag, and set limits. [Website](https://tokevo.dev) · [Releases](https://github.com/locnguyen1986/tokevo/releases)
 - **[Code AIO](https://github.com/solana221325/code-aio)** is a local-first AI agent harness I contribute to. Its plugin architecture lets developers extend the agent and run it with local models or hosted providers.
 
 My broader work spans product architecture, payment integrations and data platforms. My [LinkedIn profile](https://www.linkedin.com/in/ngonguyenlocnguyen/) covers my experience building products and engineering teams.
